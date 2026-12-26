@@ -1,0 +1,32 @@
+﻿PARTES DE OTROS AUTORES EN MAXIMOVDB
+
+El instalador de MaximovDB lleva dentro estas piezas. Cada una es de sus autores y tiene su propia licencia, que permite repartirla con el programa. Los textos completos están en la carpeta «licencias», dentro de la del programa.
+
+1. Python y lo que trae
+- Python. © Python Software Foundation. Licencia PSF.
+- Tcl/Tk, que dibuja las ventanas. © Regents of the University of California, Sun Microsystems, Scriptics y otros. Licencia Tcl/Tk.
+- OpenSSL. © The OpenSSL Project Authors. Licencia Apache 2.0.
+- SQLite. Dominio público.
+- bzip2 (© Julian Seward), libffi (© Anthony Green, Red Hat y otros), Expat, libmpdec, zlib y XZ. Licencias libres que solo piden conservar sus avisos.
+- Microsoft Visual C++ Runtime. © Microsoft. Se reparte con las condiciones de Microsoft.
+
+2. Las imágenes: Pillow
+- Pillow. © Secret Labs AB, Fredrik Lundh, Jeffrey A. Clark y colaboradores. Licencia MIT-CMU.
+- Dentro lleva Brotli, FreeType, HarfBuzz, Raqm, Little CMS, libavif, libjpeg-turbo, libpng, libwebp, OpenJPEG, libtiff, XZ y zlib-ng.
+- Portions of this software are copyright © The FreeType Project (https://freetype.org). All rights reserved.
+- This software is based in part on the work of the Independent JPEG Group.
+
+3. El cifrado: cryptography
+- cryptography. © Individual contributors. Licencia Apache 2.0 o BSD.
+- CFFI. © Armin Rigo, Maciej Fijalkowski. Licencia MIT.
+- pycparser. © Eli Bendersky. Licencia BSD.
+- Dentro lleva OpenSSL y librerías de Rust, que están en «licencias/rust.txt».
+
+4. Las letras de los diagramas
+- Liberation Sans, recortada y con otro nombre. © Google Corporation y Red Hat, Inc. Licencia SIL Open Font License 1.1.
+
+5. Lo que crea el instalador
+- PyInstaller, que empaqueta el programa. © PyInstaller Development Team. Licencia GPL con una excepción que permite usarlo en programas con cualquier licencia.
+- Inno Setup, que hace el instalador. © Jordan Russell y Martijn Laan. Licencia Inno Setup.
+
+Los iconos y los dibujos de MaximovDB no son de terceros: están hechos para el programa.

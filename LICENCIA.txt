@@ -1,0 +1,76 @@
+﻿LICENCIA DE USO DE MAXIMOVDB
+
+Copyright © 2026 Daniel Lop Barbara. Todos los derechos reservados.
+
+El presente documento regula el uso del programa de ordenador MaximovDB (en adelante, el «Programa»), creado por Daniel Lop Barbara (en adelante, el «Creador»), por toda persona física o jurídica que lo instale o utilice (en adelante, el «Usuario»). El Programa comprende su instalador, su código, su documentación, sus iconos y sus elementos gráficos, así como las actualizaciones que no se acompañen de una licencia distinta.
+
+La instalación o la utilización del Programa implica la aceptación íntegra de estas condiciones. Quien no las acepte deberá abstenerse de instalarlo y de utilizarlo.
+
+1. Objeto y concesión de la licencia
+1.1. El Creador concede al Usuario una licencia gratuita, no exclusiva, intransferible y de ámbito mundial para utilizar el Programa, por tiempo indefinido y con sujeción a lo dispuesto en este documento.
+1.2. La licencia comprende el uso personal, educativo y profesional, incluido el uso en el seno de empresas y de otras entidades.
+1.3. El Usuario podrá instalar el Programa en un número ilimitado de equipos y conservar copias de seguridad del instalador.
+1.4. El Usuario podrá difundir la dirección oficial de descarga del Programa, así como imágenes y grabaciones que muestren su funcionamiento.
+
+2. Propiedad intelectual
+2.1. Los derechos de propiedad intelectual sobre el Programa corresponden al Creador. El Programa se licencia y no se vende. Su puesta a disposición no supone la cesión ni la transmisión de derecho alguno de propiedad intelectual o industrial.
+2.2. El Creador se reserva todos los derechos que no se conceden expresamente en este documento.
+2.3. El Programa no se distribuye bajo una licencia de código abierto. El acceso material a la totalidad o a parte de su código no autoriza usos distintos de los aquí previstos.
+
+3. Contenido del Usuario
+3.1. Las bases de datos, los diagramas, las consultas, los documentos y los demás archivos que el Usuario cree o exporte mediante el Programa (en adelante, el «Contenido del Usuario») pertenecen al Usuario o a quien corresponda conforme a la ley. El Creador no adquiere derecho alguno sobre ellos.
+3.2. El Usuario podrá explotar libremente el Contenido del Usuario, también con fines comerciales, aun cuando incorpore iconos u otros elementos gráficos del Programa como parte de él.
+
+4. Integración de la Librería en otros programas
+4.1. El Usuario podrá integrar en sus propios programas los archivos de código de MaximovDB destinados a ese fin (en adelante, la «Librería») y distribuirlos con ella, a título gratuito u oneroso, siempre que concurran las siguientes condiciones:
+a) Que la Librería se incorpore íntegra y sin modificaciones, acompañada de una copia de esta licencia.
+b) Que el programa en el que se integre tenga una funcionalidad propia, no consista en un gestor de bases de datos análogo a MaximovDB y no tenga por objeto facilitar la Librería de forma independiente.
+c) Que no se atribuya a terceros la autoría de MaximovDB ni se dé a entender que el Creador patrocina o respalda dicho programa.
+4.2. Esta autorización se limita a la Librería y no alcanza a los restantes elementos del Programa. No afecta a la titularidad del programa en el que se integre.
+4.3. Quien reciba la Librería integrada en otro programa podrá utilizarla como parte de este, en los términos de la presente licencia.
+
+5. Restricciones
+5.1. Salvo autorización previa y por escrito del Creador, y sin perjuicio de lo previsto en las cláusulas 3 y 4, queda prohibido:
+a) Vender, alquilar, prestar, sublicenciar o explotar comercialmente el Programa como tal.
+b) Reproducir, distribuir o comunicar públicamente el Programa o su instalador, con o sin modificaciones, por medios distintos de los oficiales.
+c) Copiar total o parcialmente el código del Programa, o utilizarlo para desarrollar otro programa.
+d) Modificar, adaptar o traducir el Programa, o crear obras derivadas de él.
+e) Descompilar, desensamblar o someter el Programa a ingeniería inversa.
+f) Suprimir, ocultar o alterar los avisos de autoría y de derechos o el texto de esta licencia.
+g) Extraer los iconos, los elementos gráficos o la documentación para utilizarlos con independencia del Programa.
+h) Emplear la denominación o el logotipo de MaximovDB para identificar otros productos o servicios, o de forma que induzca a confusión sobre su origen.
+5.2. Las restricciones anteriores no limitan las facultades que la ley reconoce al usuario legítimo con carácter imperativo, en particular las previstas en el artículo 100 del texto refundido de la Ley de Propiedad Intelectual, aprobado por el Real Decreto Legislativo 1/1996, de 12 de abril.
+
+6. Componentes de terceros
+6.1. El Programa incorpora componentes de terceros, que se rigen por sus respectivas licencias. Estos componentes se relacionan en el archivo AVISOS-DE-TERCEROS.txt.
+6.2. En caso de contradicción, la licencia de cada componente prevalecerá respecto de dicho componente.
+
+7. Datos y conexión a internet
+7.1. El Programa funciona en el equipo del Usuario. No transmite al Creador las bases de datos ni su contenido, y el Creador no tiene acceso a ellos.
+7.2. El Programa se conecta a internet para buscar y descargar actualizaciones, alojadas en GitHub. Dicha conexión comunica a ese servicio los datos técnicos habituales, como la dirección IP y la versión instalada, y se rige por las condiciones de este. La búsqueda automática puede desactivarse en los ajustes.
+
+8. Exclusión de garantías
+8.1. El Programa se facilita de forma gratuita y en el estado en que se encuentra. En la medida permitida por la ley, el Creador no otorga garantía alguna, expresa o implícita, sobre la ausencia de errores, la disponibilidad o la idoneidad del Programa para un fin determinado.
+8.2. El Creador no queda obligado a prestar soporte técnico ni a publicar actualizaciones.
+8.3. Corresponde al Usuario mantener copias de seguridad de sus datos.
+
+9. Limitación de responsabilidad
+9.1. En la medida permitida por la ley, el Creador no responderá de los daños y perjuicios derivados del uso del Programa o de la imposibilidad de utilizarlo, incluidos la pérdida de datos, el lucro cesante y la interrupción de la actividad.
+9.2. Lo anterior no excluye la responsabilidad por dolo ni cualquier otra que no pueda excluirse o limitarse legalmente, ni menoscaba los derechos que la normativa reconoce a los consumidores y usuarios.
+
+10. Duración y resolución
+10.1. La licencia permanecerá en vigor mientras el Usuario cumpla sus condiciones.
+10.2. El incumplimiento de estas condiciones determinará la extinción de la licencia. En tal caso, el Usuario deberá cesar en el uso del Programa y eliminar todas sus copias, sin perjuicio de las acciones que correspondan al Creador.
+10.3. La extinción no afectará a los derechos del Usuario sobre el Contenido del Usuario.
+
+11. Versiones anteriores y posteriores
+11.1. Las versiones del Programa anteriores a la 1.4.2, difundidas sin un texto de licencia, se encuentran igualmente protegidas por la legislación de propiedad intelectual. La ausencia de dicho texto no supone renuncia ni cesión de derechos por parte del Creador, ni autorización para reproducir, modificar, distribuir o explotar comercialmente dichas versiones.
+11.2. A partir de la publicación de la presente licencia, el uso de las versiones anteriores queda sujeto a estas condiciones, en la medida permitida por la ley y sin efecto retroactivo.
+11.3. El Creador podrá publicar versiones posteriores sujetas a condiciones distintas, incluido el pago de un precio.
+11.4. Las condiciones de una versión posterior no modificarán las aplicables a las versiones ya publicadas con la presente licencia.
+
+12. Ley aplicable y disposiciones finales
+12.1. La presente licencia se rige por la legislación española. Cuando el Usuario tenga la condición de consumidor y resida en otro Estado, conservará la protección que le otorguen las normas imperativas de su lugar de residencia.
+12.2. Las controversias se someterán a los juzgados y tribunales que resulten competentes conforme a la ley.
+12.3. El presente documento recoge la totalidad de las condiciones de uso del Programa y sustituye a cualquier manifestación anterior sobre la misma materia.
+12.4. La nulidad o ineficacia de alguna de estas cláusulas no afectará a la validez de las restantes.

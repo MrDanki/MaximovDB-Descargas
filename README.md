@@ -31,6 +31,7 @@
 - [Copias de seguridad y contraseña](#copias-de-seguridad-y-contraseña)
 - [Para quien programa](#para-quien-programa)
 - [Preguntas frecuentes](#preguntas-frecuentes)
+- [Licencia](#licencia)
 
 ## Qué es una base de datos
 
@@ -76,12 +77,13 @@ Sale porque el instalador no lleva una firma digital, que es de pago. No quiere 
 
 ### 3. Sigue los pasos
 
-El instalador está en español. Si no quieres cambiar nada, basta con ir pulsando «Siguiente».
+El instalador está en español. Si no quieres cambiar nada, basta con aceptar la licencia e ir pulsando «Siguiente».
 
 1. **Para quién:** elige «Instalar para mí solamente». No pide permisos de administrador. La otra opción lo instala para todas las personas que usan ese ordenador, y sí los pide.
-2. **La carpeta del programa:** deja la que viene.
-3. **Acceso directo en el escritorio:** déjalo marcado para tener el icono a mano.
-4. Pulsa «Instalar» y, al terminar, «Finalizar». MaximovDB se abre solo.
+2. **La licencia:** léela y marca que la aceptas para poder seguir.
+3. **La carpeta del programa:** deja la que viene.
+4. **Acceso directo en el escritorio:** déjalo marcado para tener el icono a mano.
+5. Pulsa «Instalar» y, al terminar, «Finalizar». MaximovDB se abre solo.
 
 Después lo tienes en el escritorio y en el menú Inicio, con el nombre MaximovDB y el número de versión.
 
@@ -190,7 +192,7 @@ También suma, cuenta y saca medias. Arriba se va escribiendo la misma pregunta 
 
 ### SQL
 
-SQL es el lenguaje que se usa para preguntar a las bases de datos. No lo necesitas para usar MaximovDB, pero si te pica la curiosidad, aquí lo pruebas con tus propios datos. Puedes tener varios archivos abiertos, y ejecutar todo o solo una orden. «Bloques» te da trozos de código ya escritos con tu tabla y tus datos. En la foto, cuánto ha gastado cada uno:
+SQL es el lenguaje que se usa para preguntar a las bases de datos. No lo necesitas para usar MaximovDB, pero si te pica la curiosidad, aquí lo pruebas con tus propios datos. También puedes ejecutar un script de MySQL para crear tus tablas. Puedes tener varios archivos abiertos, y ejecutar todo o solo una orden. «Bloques» te da trozos de código ya escritos con tu tabla y tus datos. En la foto, cuánto ha gastado cada uno:
 
 ![La pestaña SQL, con una consulta y su resultado](imagenes/sql.png)
 
@@ -237,7 +239,7 @@ En «Personalización», a la izquierda, eliges los colores del programa. Hay se
 - **Un color para cada base de datos.** Su ventana de «Ejecutar» puede llevar otra paleta. Se elige en sus tres puntos, y una línea debajo del nombre enseña cuál tiene.
 - **Tus iconos.** Cada base de datos lleva uno en 3D, y cada tabla, uno plano y uno de 16 colores. En «Iconos» eliges cuáles se quedan, subes los tuyos, haces iconos con letras y juntas los que quieras en tus propios paquetes.
 
-Para cambiar el de una tabla, pulsa su icono. El dibujo y el color se eligen en la misma ventana:
+Para cambiar el de una tabla, pulsa su icono. El dibujo y el color se eligen en la misma ventana. Arriba, escribe lo que buscas: con «cita» o «reserva» sale el calendario.
 
 <p align="center"><img src="imagenes/icono-y-color.png" alt="Elegir el icono y el color de una tabla" width="700"></p>
 
@@ -291,6 +293,12 @@ No. Cada archivo lo abre un solo programa a la vez. Guárdalo en tu ordenador, n
 
 **¿Dónde aprendo más?**
 Dentro del programa, en el icono de la hoja, abajo a la izquierda. La documentación va paso a paso y con fotos.
+
+## Licencia
+
+Copyright © 2026 Daniel Lop Barbara. Todos los derechos reservados.
+
+MaximovDB es gratis, también para trabajar, pero no es de código abierto. Las condiciones están en [LICENCIA.txt](LICENCIA.txt), que también habla de las versiones anteriores a la 1.4.2. Las piezas de otros autores están en [AVISOS-DE-TERCEROS.txt](AVISOS-DE-TERCEROS.txt).
 
 ---
 
