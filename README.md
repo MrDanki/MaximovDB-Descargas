@@ -172,7 +172,7 @@ Cuando quieres ver o cambiar las tablas por dentro, arriba hay cuatro pestañas,
 
 ### Diagrama
 
-El plano de tu base de datos, como el de la primera foto. Cada tabla es una caja y cada línea dice qué va con qué. Mueves las tablas con el ratón, acercas con la rueda y les cambias el icono y el color. Con «Ordenar» se colocan solas.
+El plano de tu base de datos, como el de la primera foto. Cada tabla es una caja y cada línea dice qué va con qué. Mueves las tablas con el ratón, acercas con la rueda y les cambias el icono y el color. Con «Ordenar» se colocan solas. A la derecha hay piezas para dibujar: arrastra una tabla o una columna al dibujo y únelas con una línea.
 
 El ojo que hay junto a una columna enlazada dice qué se ve de la otra tabla, por ejemplo el nombre del cliente en vez de su número. Púlsalo para elegir otra cosa.
 
@@ -192,13 +192,13 @@ También suma, cuenta y saca medias. Arriba se va escribiendo la misma pregunta 
 
 ### SQL
 
-SQL es el lenguaje que se usa para preguntar a las bases de datos. No lo necesitas para usar MaximovDB, pero si te pica la curiosidad, aquí lo pruebas con tus propios datos. También puedes ejecutar un script de MySQL para crear tus tablas. Puedes tener varios archivos abiertos, y ejecutar todo o solo una orden. «Bloques» te da trozos de código ya escritos con tu tabla y tus datos. En la foto, cuánto ha gastado cada uno:
+SQL es el lenguaje que se usa para preguntar a las bases de datos. No lo necesitas para usar MaximovDB, pero si te pica la curiosidad, aquí lo pruebas con tus propios datos. También puedes ejecutar un script de MySQL para crear tus tablas. Puedes tener varios archivos abiertos, y ejecutar todo o solo una orden. A la derecha salen bloques de código ya escritos con tu tabla y tus datos, por categorías. Antes de borrar filas te dice cuántas son y pregunta. En la foto, cuánto ha gastado cada uno:
 
 ![La pestaña SQL, con una consulta y su resultado](imagenes/sql.png)
 
 ## Tus datos en un dibujo: el diagrama entidad-relación
 
-Es otra manera de ver tu base de datos, con rectángulos, óvalos y rombos: qué cosas guardas y qué tienen que ver entre ellas. MaximovDB te lo enseña con un clic a partir de tus tablas, y si lo cambias, las tablas cambian con él.
+Es otra manera de ver tu base de datos, con rectángulos, óvalos y rombos: qué cosas guardas y qué tienen que ver entre ellas. MaximovDB te lo enseña con un clic a partir de tus tablas, y si lo cambias, las tablas cambian con él. También puedes dibujarlo tú, arrastrando las piezas de la derecha.
 
 ![El diagrama entidad-relación del ejemplo Notas de clase](imagenes/entidad-relacion.png)
 
@@ -207,6 +207,8 @@ Es otra manera de ver tu base de datos, con rectángulos, óvalos y rombos: qué
 - **Rombo:** una relación, lo que une a las dos. Un alumno va a varias asignaturas, y a una asignatura van varios alumnos.
 - **Línea doble:** es obligatorio. Aquí, cada nota tiene que ser de un alumno.
 - **Óvalo doble:** caben varios valores, como los teléfonos de una persona.
+- **Óvalo con rayitas:** no se guarda, se calcula con otros, como un total.
+- **Óvalo unido a otros óvalos:** está hecho de partes, como una dirección con su calle y su ciudad.
 
 ¿No sabes si es 1:N o N:M? Contesta a dos preguntas y el programa te lo dice, con un ejemplo de tus propios datos:
 
@@ -250,6 +252,8 @@ Para cambiar el de una tabla, pulsa su icono. El dibujo y el color se eligen en 
 | **Traer** | Hojas de cálculo (`.xlsx`), CSV y JSON | SQLite y archivos `.sql` de MySQL o phpMyAdmin |
 | **Llevarte** | CSV (se abre con cualquier hoja de cálculo), JSON y PDF | SQLite y `.sql`, para MySQL, MariaDB u otro MaximovDB |
 
+Al llevarte una tabla en CSV o JSON, las columnas enlazadas llevan lo que has elegido para verlas, como el nombre del cliente.
+
 Tus datos son tuyos: puedes sacarlos cuando quieras y usarlos en otro programa.
 
 ## Copias de seguridad y contraseña
@@ -289,7 +293,7 @@ No. Con «Diagrama», «Hoja», «Consultas» y «Ejecutar» se hace todo lo nor
 Actualiza MaximovDB en ese ordenador. Algunas cosas nuevas no las entienden las versiones anteriores.
 
 **¿Puede abrir el mismo archivo más de una persona a la vez?**
-No. Cada archivo lo abre un solo programa a la vez. Guárdalo en tu ordenador, no en una carpeta de red.
+Desde ordenadores distintos, no: guárdalo en el tuyo, no en una carpeta de red. En el mismo ordenador sí pueden tenerlo abierto varios programas a la vez, si todos usan MaximovDB 1.4.3 o posterior.
 
 **¿Dónde aprendo más?**
 Dentro del programa, en el icono de la hoja, abajo a la izquierda. La documentación va paso a paso y con fotos.
