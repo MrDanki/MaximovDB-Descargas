@@ -22,10 +22,13 @@ El instalador de MaximovDB lleva dentro estas piezas. Cada una es de sus autores
 - pycparser. © Eli Bendersky. Licencia BSD.
 - Dentro lleva OpenSSL y librerías de Rust, que están en «licencias/rust.txt».
 
-4. Las letras de los diagramas
+4. La conexión con un servidor: PyMySQL
+- PyMySQL. © PyMySQL contributors. Licencia MIT.
+
+5. Las letras de los diagramas
 - Liberation Sans, recortada y con otro nombre. © Google Corporation y Red Hat, Inc. Licencia SIL Open Font License 1.1.
 
-5. Lo que crea el instalador
+6. Lo que crea el instalador
 - PyInstaller, que empaqueta el programa. © PyInstaller Development Team. Licencia GPL con una excepción que permite usarlo en programas con cualquier licencia.
 - Inno Setup, que hace el instalador. © Jordan Russell y Martijn Laan. Licencia Inno Setup.
 

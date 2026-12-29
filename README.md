@@ -28,6 +28,7 @@
 - [Los ejemplos](#los-ejemplos)
 - [Ponerlo a tu gusto](#ponerlo-a-tu-gusto)
 - [Traer y llevarte tus datos](#traer-y-llevarte-tus-datos)
+- [Conectar a un servidor](#conectar-a-un-servidor)
 - [Copias de seguridad y contraseña](#copias-de-seguridad-y-contraseña)
 - [Para quien programa](#para-quien-programa)
 - [Preguntas frecuentes](#preguntas-frecuentes)
@@ -256,6 +257,21 @@ Al llevarte una tabla en CSV o JSON, las columnas enlazadas llevan lo que has el
 
 Tus datos son tuyos: puedes sacarlos cuando quieras y usarlos en otro programa.
 
+## Conectar a un servidor
+
+¿Tienes una web con su base de datos? MaximovDB también abre las que están en un servidor MySQL o MariaDB, en tu hosting o en tu propio ordenador, como la de XAMPP. Pulsa «Conectar a un servidor», a la izquierda, y copia los datos del panel de tu hosting.
+
+![Las reservas de una web, abiertas desde su servidor](imagenes/servidor.png)
+
+- **Mira sin miedo.** Se abre en modo vista, que no cambia nada, y lo que cambia en el servidor aparece solo.
+- **Cambia cuando quieras.** «Permitir cambios…» te pide otra vez la contraseña. Lo que escribes en la «Hoja» llega al pulsar «Guardar en el servidor», y lo demás, al momento.
+- **Hazte una copia.** «Hacer una copia», en los tres puntos, la convierte en una base de datos de tu ordenador para probar lo que quieras.
+
+Si no conecta, busca «MySQL remoto» en el panel de tu hosting y permite tu IP. No se abren las de más de 60 MB. La contraseña no se guarda.
+
+> [!WARNING]
+> Con los cambios permitidos trabajas con los datos reales de tu web. Ahí Ctrl+Z no los recupera y MaximovDB no hace copias: haz una en tu hosting antes de un cambio grande.
+
 ## Copias de seguridad y contraseña
 
 - **Copias automáticas.** Se hacen al abrir, al cerrar, cada 10 minutos si hay cambios y antes de borrar una tabla o una columna. Para volver a una, pulsa los tres puntos de la base de datos y elige «Copias de seguridad…».
@@ -272,16 +288,16 @@ Los programas hechos en Python 3.10 o posterior pueden usar una base de datos de
 ## Preguntas frecuentes
 
 **¿Necesito internet?**
-Solo para descargarlo y para buscar versiones nuevas. Lo demás funciona sin conexión.
+Solo para descargarlo, para buscar versiones nuevas y para abrir una base de datos de un servidor en internet. Lo demás funciona sin conexión.
 
 **¿Dónde se guardan mis datos?**
-En tu ordenador, en la carpeta MaximovDB, dentro de Documentos, si no eliges otra. Cada base de datos es un solo archivo que acaba en `.mxdb`.
+En tu ordenador, en la carpeta MaximovDB, dentro de Documentos, si no eliges otra. Cada base de datos es un solo archivo que acaba en `.mxdb`. Las de un servidor siguen en su servidor.
 
 **¿Cómo la paso a otro ordenador?**
 Copia el archivo `.mxdb`, instala allí MaximovDB y pulsa «Abrir base de datos». Se ve igual, con sus colores y todo colocado.
 
 **¿Qué pasa si borro algo sin querer?**
-Ctrl+Z, en la pestaña «Hoja», deshace los cambios de las filas. Para volver más atrás están las copias de seguridad.
+Ctrl+Z, en la pestaña «Hoja», deshace los cambios de las filas. Para volver más atrás están las copias de seguridad. En una base de datos de un servidor no hay ninguna de las dos cosas.
 
 **¿Se pierden mis datos si actualizo o desinstalo el programa?**
 No. Tus archivos se quedan donde están.

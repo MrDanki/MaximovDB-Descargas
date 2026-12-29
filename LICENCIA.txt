@@ -48,6 +48,7 @@ h) Emplear la denominación o el logotipo de MaximovDB para identificar otros pr
 7. Datos y conexión a internet
 7.1. El Programa funciona en el equipo del Usuario. No transmite al Creador las bases de datos ni su contenido, y el Creador no tiene acceso a ellos.
 7.2. El Programa se conecta a internet para buscar y descargar actualizaciones, alojadas en GitHub. Dicha conexión comunica a ese servicio los datos técnicos habituales, como la dirección IP y la versión instalada, y se rige por las condiciones de este. La búsqueda automática puede desactivarse en los ajustes.
+7.3. Cuando el Usuario configure una conexión con un servidor de bases de datos, el Programa se comunicará directamente con dicho servidor y le transmitirá las credenciales, las órdenes y los datos necesarios para su uso. Corresponde al Usuario disponer de autorización para acceder al servidor y para modificar sus datos. El Creador no interviene en dicha conexión ni recibe dato alguno de ella.
 
 8. Exclusión de garantías
 8.1. El Programa se facilita de forma gratuita y en el estado en que se encuentra. En la medida permitida por la ley, el Creador no otorga garantía alguna, expresa o implícita, sobre la ausencia de errores, la disponibilidad o la idoneidad del Programa para un fin determinado.
