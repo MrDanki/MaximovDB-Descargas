@@ -6,7 +6,7 @@
 </p>
 
 <p align="center"><b>Tus datos más simples y accesibles.</b></p>
-**Web oficial y editor online: [maximovdb.com](https://maximovdb.com)**
+<p align="center"><b>Web oficial y editor online: <a href="https://maximovdb.com">maximovdb.com</a></b></p>
 <p align="center"><a href="https://github.com/MrDanki/MaximovDB-Descargas/releases/latest"><b>⬇ Descargar la última versión para Windows</b></a></p>
 
 ![El diagrama de MaximovDB con el ejemplo de una clínica de estética](imagenes/diagrama.png)
